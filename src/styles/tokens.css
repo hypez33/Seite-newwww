@@ -1,0 +1,38 @@
+:root {
+  --font-display: 'Plus Jakarta Sans', 'DM Sans', 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+
+  --color-bg: #e0e5ec;
+  --color-fg: #3d4852;
+  --color-muted: #6b7280;
+  --color-accent: #6c63ff;
+  --color-accent-light: #8b84ff;
+  --color-accent-secondary: #38b2ac;
+  --color-placeholder: #a0aec0;
+
+  --radius-card: 32px;
+  --radius-base: 16px;
+  --radius-inner: 12px;
+  --radius-round: 9999px;
+
+  --shadow-light: rgba(255, 255, 255, 0.55);
+  --shadow-light-strong: rgba(255, 255, 255, 0.6);
+  --shadow-dark: rgba(163, 177, 198, 0.62);
+  --shadow-dark-strong: rgba(163, 177, 198, 0.72);
+
+  --shadow-extruded: 9px 9px 16px var(--shadow-dark), -9px -9px 16px var(--shadow-light);
+  --shadow-extruded-hover: 12px 12px 20px var(--shadow-dark-strong),
+    -12px -12px 20px var(--shadow-light-strong);
+  --shadow-extruded-small: 5px 5px 10px var(--shadow-dark), -5px -5px 10px var(--shadow-light);
+  --shadow-inset: inset 6px 6px 10px var(--shadow-dark), inset -6px -6px 10px var(--shadow-light);
+  --shadow-inset-deep: inset 10px 10px 20px var(--shadow-dark-strong),
+    inset -10px -10px 20px var(--shadow-light-strong);
+  --shadow-inset-small: inset 3px 3px 6px var(--shadow-dark),
+    inset -3px -3px 6px var(--shadow-light);
+
+  --duration-standard: 300ms;
+  --duration-weighty: 500ms;
+  --easing-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --container-width: 78rem;
+}
